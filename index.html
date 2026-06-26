@@ -430,13 +430,13 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* ─── CONFIG SUPABASE (à remplacer par vos vraies clés) ─── */
-const SUPABASE_URL = 'ngdjoimqyxgydkcjfxzd';
+const SUPABASE_URL = 'ngdjoimqyxgydkcjfxzd.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5nZGpvaW1xeXhneWRrY2pmeHpkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0NjAwNDUsImV4cCI6MjA5ODAzNjA0NX0.qWctxGNcMRl3KNkBSDfnswXoVN9LPoSqldbABeUu_tM';
 const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 /* ─── DATE DE SESSION (modifiable ici) ─── */
 // FORMAT : 'AAAA-MM-JJTHH:MM:SS'
-const SESSION_DATE = new Date('2026-07-04T08:00:00');
+const SESSION_DATE = new Date('2026-06-04T08:00:00');
 
 /* ─── COMPTE À REBOURS ─── */
 function updateCountdown() {
